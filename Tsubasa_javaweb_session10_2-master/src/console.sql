@@ -1,5 +1,7 @@
-create database db_springthymeleaf_tsubasa;
-use db_springthymeleaf_tsubasa;
+create database db_springthymeleaf;
+use db_springthymeleaf;
+
+
 create table customers(
                           id int auto_increment primary key,
                           full_name varchar(70),
@@ -19,3 +21,6 @@ create table rooms(
                       price double not null check ( price>=1 ),
                       image varchar(255) not null
 );
+
+SELECT * FROM customers;
+SELECT * FROM rooms;
